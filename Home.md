@@ -8,3 +8,8 @@ Objectives for next week are having made the two groups that will work on their 
 The basic theoretical concepts behind Neural Networks and Convolutional Neural Networks were discussed. Then, everyone familiarised themselves with the PyTorch library. We did that by watching a tutorial together in the classroom and then each of us continued working on that at home.
 
 The objective of tomorrow will be to build a preliminary Neural Network to get familiar with tasks that lie ahead in the coming few weeks 
+
+## Wednesday January 8th
+The group was split into two. One group focused on processing the data into numpy arrays that could be then processed into the Neural Network whilst the other group focused on laying the groundwork for the overall structure of the Convolutional Neural Network. 
+
+The objective of tomorrow will be to continue the work of today as well as start to brainstorm on the two discussed methods to compute depth maps.
