@@ -13,3 +13,8 @@ The objective of tomorrow will be to build a preliminary Neural Network to get f
 The group was split into two. One group focused on processing the data into numpy arrays that could be then processed into the Neural Network whilst the other group focused on laying the groundwork for the overall structure of the Convolutional Neural Network. 
 
 The objective of tomorrow will be to continue the work of today as well as start to brainstorm on the two discussed methods to compute depth maps.
+
+## Thursday January 9th
+The group continued to work in two teams. The Neural Network has now a definite structure. Some additional work still needs to be implemented, namely: the NN is too slow and requires too much ram to run, the training of the network hasn't been addressed yet, and lastly, the feeding of the data into the NN is still dubious.
+
+The objectives of tomorrow include: to address the issues related to the NN, order a stereo-raspberrypi, contact Jacco to get his insights into the aforementioned problematics relative to the NN.
